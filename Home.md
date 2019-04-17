@@ -4,7 +4,7 @@
 
 ### Main Page : 
 
-### Game Page 1 :
+### Game Page 1 : [Game Page 1](https://github.com/moecherry99/Mobile/wiki/Game-Page-1)
 
 ### Game Page 2 :
 
