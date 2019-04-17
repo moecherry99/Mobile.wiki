@@ -1,1 +1,7 @@
 # Game Page 3
+
+How ideas were taught of : Reflexes are very important in life, so designing a game to somehow train them was a nice idea. Due to being a gamer myself, reflexes are very much needed in order to thrive while gaming. This idea was neat to me as again I am a competitive person myself, so getting a better time every time I played the game was interesting and fun.
+
+How it was developed : Worked much like the Game Page 2 stopwatch, all I needed was two buttons and one to ready the timer and then one to stop the timer when it was clicked. The random time for the button to appear between 3 and 10 seconds was challenging but it seemed like a do-able idea. All that was needed was a few boolean values and a Random time span for the application.
+
+Bugs encountered : Still one bug in the game, the first time button is clicked gives back a null value but is easily bypassed by just clicking the button again. This isn't much of an issue as if the user reads the Rules page they will see that this may be intentional and not a bug, but it is a bug on a developers point of view. Users can just see it as a confirmation button. Other bugs included things like the timer not showing the time correctly in seconds, so the (double) had to be added when the division of the milliseconds was included. (1 second = 1000 milliseconds so divide the result by 1000 and add the double on the second for precise values).
