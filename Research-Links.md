@@ -1,2 +1,19 @@
 # Research Links
 
+This is the Research Links page and references as to where code was found to help out with the development process.
+
+Click Counter helper - [https://stackoverflow.com/questions/24011869/handling-a-buttons-click-event-in-xaml](https://stackoverflow.com/questions/24011869/handling-a-buttons-click-event-in-xaml) <- Stack Overflow error (3rd April 20:31pm)
+
+Click Counter YouTube video - [https://www.youtube.com/watch?v=0gyySFnmZA8](https://www.youtube.com/watch?v=0gyySFnmZA8) 
+
+Timer App with Laps - [https://www.c-sharpcorner.com/article/create-timer-task-application-in-xamarin-forms-using-visual-studio/](https://www.c-sharpcorner.com/article/create-timer-task-application-in-xamarin-forms-using-visual-studio/) 
+
+CSS links - [https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/styles/css/](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/styles/css/)
+
+Successful timer - [https://forums.xamarin.com/discussion/90177/timer-class-in-xamarin-forms](https://forums.xamarin.com/discussion/90177/timer-class-in-xamarin-forms)
+
+Text confirmation link helper - [https://stackoverflow.com/questions/34988044/validating-label-content-equal-to-null-or-string-empty](https://stackoverflow.com/questions/34988044/validating-label-content-equal-to-null-or-string-empty)
+
+Random strings - [ https://stackoverflow.com/questions/6695187/pick-random-string-from-array]( https://stackoverflow.com/questions/6695187/pick-random-string-from-array)
+
+Stopwatch link for game 2/3 - [https://stackoverflow.com/questions/43031266/how-to-stop-a-stopwatch-with-a-button-click-in-xamarin](https://stackoverflow.com/questions/43031266/how-to-stop-a-stopwatch-with-a-button-click-in-xamarin)
