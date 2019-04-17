@@ -6,6 +6,6 @@
 
 ### Game Page 1 : [Game Page 1](https://github.com/moecherry99/Mobile/wiki/Game-Page-1)
 
-### Game Page 2 :
+### Game Page 2 : [Game Page 2](https://github.com/moecherry99/Mobile/wiki/Game-Page-2)
 
 ### Game Page 3 :
